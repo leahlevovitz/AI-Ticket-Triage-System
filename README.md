@@ -54,8 +54,6 @@ python app.py
 ```
 Then open **http://localhost:8080**.
 
-## 💡 What I learned
-Good AI engineering isn't "use the model for everything". It's choosing **where** a model adds value and where a simple rule is faster, cheaper and safer.
 
 ---
 👩‍💻 Built by **Leah Levovitz** · [GitHub](https://github.com/leahlevovitz)
